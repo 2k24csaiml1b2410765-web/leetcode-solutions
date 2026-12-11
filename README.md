@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0733-flood-fill) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Math
 |  |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0148-sort-list) |
 | [0268-missing-number](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0268-missing-number) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Bracket Sequences
 |  |
 | ------- |
