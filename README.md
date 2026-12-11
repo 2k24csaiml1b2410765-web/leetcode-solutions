@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0463-island-perimeter) |
 | [0575-distribute-candies](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0575-distribute-candies) |
 | [0704-binary-search](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Math
@@ -194,4 +195,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0135-candy](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0135-candy) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
