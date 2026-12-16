@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0148-sort-list) |
 | [0268-missing-number](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0268-missing-number) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -194,10 +196,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0148-sort-list) |
+| [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0148-sort-list) |
+| [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Greedy
 |  |
 | ------- |
@@ -207,4 +211,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0724-find-pivot-index](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
